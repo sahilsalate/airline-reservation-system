@@ -22,7 +22,7 @@ public class BookingService {
         booking.setBookingDate(LocalDate.now());
         booking.setPaymentStatus("Confirmed");
 
-        // ⭐ Assign automatic seat numbers here
+        //  Assign automatic seat numbers 
         String seatNumbers = assignSeatNumbers(
                 booking.getFlightId(),
                 booking.getNumberOfPassengers()
@@ -47,10 +47,9 @@ public class BookingService {
         return bookingRepository.save(existingBooking);
     }
 
-    // ==========================
+   
     //       AUTO SEATING LOGIC
-    // ==========================
-
+    
     private String assignSeatNumbers(Long flightId, int seatsNeeded) {
 
         // get all existing bookings for that flight
@@ -102,11 +101,9 @@ public class BookingService {
 
 
 
-    // ===========================
+  
     //       OTHER METHODS
-    // ===========================
-
-    public List<Booking> getBookingsByEmail(String email) {
+   public List<Booking> getBookingsByEmail(String email) {
         return bookingRepository.findByEmail(email);
     }
 
