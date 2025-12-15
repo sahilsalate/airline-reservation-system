@@ -27,7 +27,7 @@ public class Booking {
     private String paymentStatus;
     private String seatNumber;
 
-    // -------- GETTERS & SETTERS ----------
+    //  GETTERS & SETTERS 
 
     public Long getId() {
         return id;
